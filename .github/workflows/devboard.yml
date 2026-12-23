@@ -10,6 +10,9 @@ jobs:
   code-lint:
     runs-on: ubuntu-latest
     steps:
+      - name: Clonning the code
+        uses: Actions/checkout@v7
+        
       - name: checking the code
         run: npx @biomejs/biome check ./frontend
 
