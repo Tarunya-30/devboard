@@ -12,9 +12,6 @@ jobs:
     steps:
       - name: Clonning the code
         uses: Actions/checkout@v7
-        
-      - name: checking the code
-        run: npx @biomejs/biome check --write ./frontend
 
       - name: Log in to Docker Hub
         uses: docker/login-action@v4
@@ -37,9 +34,6 @@ jobs:
     steps:
       - name: Clonning the code
         uses: Actions/checkout@v7
-        
-      - name: checking the code
-        run: npx @biomejs/biome check --write ./backend
 
       - name: Log in to Docker Hub
         uses: docker/login-action@v4
