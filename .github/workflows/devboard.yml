@@ -7,7 +7,13 @@ on:
 
 
 jobs:
+  code-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checking the code
+        run: npx @biomejs/biome check ./frontend
 
+  
   build-push:
     runs-on: ubuntu-latest
     steps:
